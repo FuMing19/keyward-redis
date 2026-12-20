@@ -1,0 +1,11 @@
+{
+ "k": 10, "shares": 0.05, "seeds": [1], "extra_seeds": [], "small_key": 2000, "load_workers": 8,
+ "tuning_queries": 100, "test_queries": 300, "tuning_recall": 0.96,
+ "main_docs": 10000, "main_policies": ["tree", "erbac"], "client_seconds": 0.5, "client_rounds": 3, "change_shares": [0.05, 0.5], "client_counts": [1, 4, 8],
+ "budget_docs": 10000, "budgets": [1.1, 1.5, 2.5],
+ "scale_docs": [5000], "random_docs": 5000,
+ "attack_docs": 5000, "attack_queries": 5,
+ "change_docs": 5000, "change_seconds": 3, "readers": 4,
+ "crash_docs": 3000, "crash_trials": 3,
+ "ablation_docs": 10000, "ablation_budgets": [1.5, 2.5], "write_changes": 50, "changes_per_query": 1.0
+}

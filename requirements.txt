@@ -1,0 +1,8 @@
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+redis==8.2.1
+hiredis==3.5.0
+spacy==3.8.21
+pytest==9.1.1
+en_core_web_md @ https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.8.0/en_core_web_md-3.8.0-py3-none-any.whl

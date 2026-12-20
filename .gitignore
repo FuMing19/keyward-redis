@@ -1,0 +1,6 @@
+__pycache__/
+*.part
+*.part.npz
+/data/
+/results/quick/
+.DS_Store

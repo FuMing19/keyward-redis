@@ -1,0 +1,29 @@
+name: keyward
+services:
+  redis:
+    # the official image, fixed by its digest, so that everyone runs exactly the same program
+    image: redis:8.12.2@sha256:f0f308ce3b9a22a57e11df9e8d7fdfc48daf4351c3ca3d2c017a2fb0e9df071a
+    # no port is published: only the bench container can reach this server
+    command:
+      - sh
+      - -c
+      - touch /data/users.acl && exec redis-server --save '' --appendonly no --aclfile /data/users.acl --maxclients 20000 --protected-mode no
+    restart: on-failure
+    ulimits: &files                 # every client opens one connection per role
+      nofile:
+        soft: 65536
+        hard: 65536
+  bench:
+    build: .
+    init: true
+    depends_on:
+      - redis
+    ulimits: *files
+    environment:
+      KEYWARD_ADMIN_PASSWORD: ${KEYWARD_ADMIN_PASSWORD:-local-test-only}
+      TZ: Asia/Kuala_Lumpur
+    volumes:
+      - .:/app
+      - vectors:/data
+volumes:
+  vectors:
