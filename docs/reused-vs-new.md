@@ -6,7 +6,7 @@
 | AG News articles | Public dataset of news articles for research. The script downloads it from https://github.com/mhjabreel/CharCnn_Keras and checks its SHA-256. It is not copied into this repository |
 | en_core_web_md 3.8.0 word vectors | spaCy, MIT licence, https://github.com/explosion/spacy-models, installed unchanged |
 | Permission generators (tree, ERBAC, uniform) | Written for this project from the description in the HoneyBee paper [1] |
-| HoneyBee partitioning | **Our re-implementation** of Algorithm 1 in [1]. We found no public code. Where the paper is open (what to do when the largest partition cannot be improved), we chose the reading that helps HoneyBee |
+| HoneyBee partitioning | **Our re-implementation** of Algorithm 1 in [1], for Redis. The authors' own code (https://github.com/rjzhb/VectorSearch-RBAC, found after the runs) is written for PostgreSQL with pgvector, so it was not used here. Where the paper is open (what to do when the largest partition cannot be improved), we chose the reading that helps HoneyBee |
 | SIEVE index selection | **Our re-implementation** of the greedy rule in [2] for role filters. The authors' code (https://github.com/BillyZhaohengLi/SIEVE-vldb25, read at commit 9f128f4) has no licence file at its top level, so nothing from it is copied. Its brute-force branch is left out, because Redis Vector Sets offer no ready-made filter bitmap |
 | Grouping documents by their exact set of roles | Also found in Veda [3], a preprint of May 2026; credited in the report |
 | The purity rule tied to Redis key permissions, the planner, the set cover for rare role sets, the cost of permission changes in the planner | New in this project |
