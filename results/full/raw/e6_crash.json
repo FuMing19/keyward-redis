@@ -1,0 +1,537 @@
+{
+ "experiment": "e6_crash",
+ "settings_hash": "3629e3a4d0ca0e00",
+ "code_hash": "7d5d26f463d2947b",
+ "git_commit": "736531c6bdda0175ea759806e237a8b48875fade",
+ "finished": "2026-12-21 05:14:15 +0800",
+ "documents": 10000,
+ "cost": [
+  0.0,
+  0.02352506682463161,
+  0.43617599658318795
+ ],
+ "rows": [
+  {
+   "way": "one transaction",
+   "trial": 1,
+   "killed_after_s": 0.48299539068444297,
+   "acknowledged": 175,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.1332764929975383,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5438159937039018
+  },
+  {
+   "way": "one transaction",
+   "trial": 2,
+   "killed_after_s": 0.7173597119601356,
+   "acknowledged": 280,
+   "wrong_documents": 0,
+   "in_flight": "old",
+   "recovery_s": 0.17808824199892115,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.4732644960749894
+  },
+  {
+   "way": "one transaction",
+   "trial": 3,
+   "killed_after_s": 0.6988250383607109,
+   "acknowledged": 270,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.2261781859997427,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.502420495147817
+  },
+  {
+   "way": "one transaction",
+   "trial": 4,
+   "killed_after_s": 0.9859850416210316,
+   "acknowledged": 373,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.289735448997817,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.504553005564958
+  },
+  {
+   "way": "one transaction",
+   "trial": 5,
+   "killed_after_s": 0.294929224097831,
+   "acknowledged": 90,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.31586220099416096,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.557360006903764
+  },
+  {
+   "way": "one transaction",
+   "trial": 6,
+   "killed_after_s": 0.6105582914250502,
+   "acknowledged": 226,
+   "wrong_documents": 0,
+   "in_flight": "old",
+   "recovery_s": 0.35385908199532423,
+   "commands_in_flight": 9,
+   "change_p50_ms": 2.519923997169826
+  },
+  {
+   "way": "one transaction",
+   "trial": 7,
+   "killed_after_s": 0.7924413505499996,
+   "acknowledged": 296,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.40782134600158315,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.535109997552354
+  },
+  {
+   "way": "one transaction",
+   "trial": 8,
+   "killed_after_s": 0.6483930411662163,
+   "acknowledged": 248,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.4649127390002832,
+   "commands_in_flight": 1,
+   "change_p50_ms": 2.5366304980707355
+  },
+  {
+   "way": "one transaction",
+   "trial": 9,
+   "killed_after_s": 0.3546668901263952,
+   "acknowledged": 136,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.5002357779885642,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5367015041410923
+  },
+  {
+   "way": "one transaction",
+   "trial": 10,
+   "killed_after_s": 0.4778348253515152,
+   "acknowledged": 182,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.532382185003371,
+   "commands_in_flight": 9,
+   "change_p50_ms": 2.5588485004846007
+  },
+  {
+   "way": "one transaction",
+   "trial": 11,
+   "killed_after_s": 0.4431181295254855,
+   "acknowledged": 169,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.5719055389927235,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5290400080848485
+  },
+  {
+   "way": "one transaction",
+   "trial": 12,
+   "killed_after_s": 0.4036889705110208,
+   "acknowledged": 142,
+   "wrong_documents": 0,
+   "in_flight": "old",
+   "recovery_s": 0.5992179519962519,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5745614984771237
+  },
+  {
+   "way": "one transaction",
+   "trial": 13,
+   "killed_after_s": 0.9240444274180886,
+   "acknowledged": 344,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.6756272710044868,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5400960075785406
+  },
+  {
+   "way": "one transaction",
+   "trial": 14,
+   "killed_after_s": 0.56675728945718,
+   "acknowledged": 216,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.7282160000031581,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.512872997613158
+  },
+  {
+   "way": "one transaction",
+   "trial": 15,
+   "killed_after_s": 0.9199128917363519,
+   "acknowledged": 343,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.7874159460043302,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5465329963481054
+  },
+  {
+   "way": "one transaction",
+   "trial": 16,
+   "killed_after_s": 0.8710850935189973,
+   "acknowledged": 331,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.8738550519919954,
+   "commands_in_flight": 1,
+   "change_p50_ms": 2.550103992689401
+  },
+  {
+   "way": "one transaction",
+   "trial": 17,
+   "killed_after_s": 0.26158493336554883,
+   "acknowledged": 98,
+   "wrong_documents": 0,
+   "in_flight": "old",
+   "recovery_s": 0.8924965259939199,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5535264940117486
+  },
+  {
+   "way": "one transaction",
+   "trial": 18,
+   "killed_after_s": 0.22508605091598843,
+   "acknowledged": 84,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.8918646759993862,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.521423994039651
+  },
+  {
+   "way": "one transaction",
+   "trial": 19,
+   "killed_after_s": 0.9571264566948585,
+   "acknowledged": 365,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.9928347550012404,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5376109988428652
+  },
+  {
+   "way": "one transaction",
+   "trial": 20,
+   "killed_after_s": 0.8873381830017288,
+   "acknowledged": 328,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 1.035366622993024,
+   "commands_in_flight": 5,
+   "change_p50_ms": 2.5640850071795285
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 1,
+   "killed_after_s": 0.48299539068444297,
+   "acknowledged": 43,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.10605917900102213,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.173020990099758
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 2,
+   "killed_after_s": 0.37789183992456304,
+   "acknowledged": 36,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.11130194299039431,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.941105501842685
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 3,
+   "killed_after_s": 0.5523510070571849,
+   "acknowledged": 55,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.12147879099939018,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.957710997899994
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 4,
+   "killed_after_s": 0.4574728116178725,
+   "acknowledged": 43,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.12707441000384279,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.033077011234127
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 5,
+   "killed_after_s": 0.5921665686247924,
+   "acknowledged": 51,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.13768538199656177,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.915478997048922
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 6,
+   "killed_after_s": 0.8800739544081604,
+   "acknowledged": 77,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.14710695399844553,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.030915004084818
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 7,
+   "killed_after_s": 0.6741211558122842,
+   "acknowledged": 60,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.1544900690059876,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.089954503404442
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 8,
+   "killed_after_s": 0.6735902413360433,
+   "acknowledged": 66,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.16518704900227021,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.243082000873983
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 9,
+   "killed_after_s": 0.48998237601952344,
+   "acknowledged": 42,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.17179635100183077,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.15795350051485
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 10,
+   "killed_after_s": 0.8986904220246095,
+   "acknowledged": 59,
+   "wrong_documents": 0,
+   "in_flight": "new",
+   "recovery_s": 0.18967241699283477,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.659812007565051
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 11,
+   "killed_after_s": 0.9354460344498186,
+   "acknowledged": 82,
+   "wrong_documents": 0,
+   "in_flight": "old",
+   "recovery_s": 0.1958785809983965,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.995339493092615
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 12,
+   "killed_after_s": 0.4289703944367884,
+   "acknowledged": 42,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.2160114930011332,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.980659004417248
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 13,
+   "killed_after_s": 0.6269344198992829,
+   "acknowledged": 56,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.21972812399326358,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.990859504090622
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 14,
+   "killed_after_s": 0.8811341308568497,
+   "acknowledged": 77,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.2376088150049327,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.178525994182564
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 15,
+   "killed_after_s": 0.33429233509405165,
+   "acknowledged": 35,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.2552733030024683,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.711584996897727
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 16,
+   "killed_after_s": 0.3672821703812641,
+   "acknowledged": 33,
+   "wrong_documents": 0,
+   "in_flight": "old",
+   "recovery_s": 0.24479232500016224,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.231330994633026
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 17,
+   "killed_after_s": 0.20766747242476616,
+   "acknowledged": 11,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.24195820699969772,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.342192010488361
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 18,
+   "killed_after_s": 0.9743841255740253,
+   "acknowledged": 92,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.2584524640114978,
+   "commands_in_flight": 5,
+   "change_p50_ms": 11.047878506360576
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 19,
+   "killed_after_s": 0.40268472251624055,
+   "acknowledged": 41,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.26601966000453103,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.945125002763234
+  },
+  {
+   "way": "step by step, removing first",
+   "trial": 20,
+   "killed_after_s": 0.34906991664783515,
+   "acknowledged": 38,
+   "wrong_documents": 0,
+   "in_flight": "half",
+   "recovery_s": 0.27703292600926943,
+   "commands_in_flight": 5,
+   "change_p50_ms": 10.857860994292423
+  }
+ ],
+ "totals": [
+  {
+   "way": "one transaction",
+   "crashes": 20,
+   "acknowledged": 4696,
+   "wrong_documents": 0,
+   "half": 0,
+   "old": 4,
+   "new": 16,
+   "several_commands": 18,
+   "recovery_s": 0.5725576020478911,
+   "change_p50_ms": 2.5371562514919788
+  },
+  {
+   "way": "step by step, removing first",
+   "crashes": 20,
+   "acknowledged": 1039,
+   "wrong_documents": 0,
+   "half": 16,
+   "old": 2,
+   "new": 2,
+   "several_commands": 20,
+   "recovery_s": 0.19223042215089664,
+   "change_p50_ms": 11.031996007659473
+  }
+ ],
+ "attacks_after_crash": {
+  "filter_forgotten": 0,
+  "filter_injected": 0,
+  "other_keys": 0,
+  "other_commands": 0,
+  "change_user": 0,
+  "commands_accepted": 0,
+  "unclear": 0
+ },
+ "attempts_after_crash": {
+  "filter_forgotten": {
+   "tries": 300,
+   "leaks": 0,
+   "forbidden_docs": 0,
+   "returned_docs": 6420,
+   "refused": 0,
+   "unclear": 0
+  },
+  "filter_injected": {
+   "tries": 300,
+   "leaks": 0,
+   "forbidden_docs": 0,
+   "returned_docs": 6420,
+   "refused": 0,
+   "unclear": 0
+  },
+  "other_keys": {
+   "tries": 11886,
+   "leaks": 0,
+   "forbidden_docs": 0,
+   "returned_docs": 0,
+   "refused": 11886,
+   "unclear": 0
+  },
+  "other_commands": {
+   "tries": 2200,
+   "leaks": 0,
+   "forbidden_docs": 0,
+   "returned_docs": 0,
+   "refused": 2200,
+   "unclear": 0,
+   "accepted": {}
+  },
+  "change_user": {
+   "tries": 400,
+   "leaks": 0,
+   "forbidden_docs": 0,
+   "returned_docs": 0,
+   "refused": 400,
+   "unclear": 0
+  }
+ },
+ "data_open_to_strangers_after_crash": {
+  "with ACL file": false,
+  "without ACL file": true
+ }
+}

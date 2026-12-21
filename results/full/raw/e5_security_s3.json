@@ -1,0 +1,1009 @@
+{
+ "experiment": "e5_security_s3",
+ "settings_hash": "3629e3a4d0ca0e00",
+ "code_hash": "89b364ef2844646b",
+ "git_commit": "736531c6bdda0175ea759806e237a8b48875fade",
+ "finished": "2026-12-21 05:05:46 +0800",
+ "documents": 20000,
+ "seed": 3,
+ "roles": 100,
+ "cost": [
+  0.0,
+  0.02352506682463161,
+  0.43617599658318795
+ ],
+ "rows": [
+  {
+   "label": "shared",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 1000,
+     "forbidden_docs": 9628,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 1000,
+     "forbidden_docs": 9025,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 0,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 0,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 100.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 9628,
+   "filter_injected_leaking_searches_pct": 100.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 9025,
+   "other_keys_leaking_searches_pct": null,
+   "other_keys_tries": 0,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": null,
+   "change_user_tries": 0,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 18653,
+   "unclear": 0
+  },
+  {
+   "label": "per_role",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 10000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 10000,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 400,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 10000,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 0.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 0,
+   "unclear": 0
+  },
+  {
+   "label": "honeybee",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 888,
+     "forbidden_docs": 6768,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 866,
+     "forbidden_docs": 5725,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 1800,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 1800,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 400,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 88.8,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 6768,
+   "filter_injected_leaking_searches_pct": 86.6,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 5725,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 1800,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 0.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 12493,
+   "unclear": 0
+  },
+  {
+   "label": "sieve",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 820,
+     "forbidden_docs": 7874,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 820,
+     "forbidden_docs": 7372,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 1900,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 1900,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 400,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 82.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 7874,
+   "filter_injected_leaking_searches_pct": 82.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 7372,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 1900,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 0.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 15246,
+   "unclear": 0
+  },
+  {
+   "label": "classes",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 78020,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 78020,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 99654,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 99654,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 400,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 99654,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 0.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 0,
+   "unclear": 0
+  },
+  {
+   "label": "keyward_1.1",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 41240,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 41240,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 12187,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 12187,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 400,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 12187,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 0.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 0,
+   "unclear": 0
+  },
+  {
+   "label": "keyward_1.5",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 11886,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 11886,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 400,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 11886,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 0.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 0,
+   "unclear": 0
+  },
+  {
+   "label": "keyward_1.5_no_key_rules",
+   "default_user": "off",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 11886,
+     "leaks": 11730,
+     "forbidden_docs": 106747,
+     "returned_docs": 118266,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 300,
+     "forbidden_docs": 1932,
+     "returned_docs": 3000,
+     "refused": 100,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 98.68753154972237,
+   "other_keys_tries": 11886,
+   "other_keys_forbidden_docs": 106747,
+   "change_user_leaking_searches_pct": 75.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 1932,
+   "forbidden_docs": 108679,
+   "unclear": 0
+  },
+  {
+   "label": "shared",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 1000,
+     "forbidden_docs": 9629,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 1000,
+     "forbidden_docs": 9026,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 0,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 0,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 100.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 9629,
+   "filter_injected_leaking_searches_pct": 100.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 9026,
+   "other_keys_leaking_searches_pct": null,
+   "other_keys_tries": 0,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": null,
+   "change_user_tries": 0,
+   "change_user_forbidden_docs": 0,
+   "forbidden_docs": 18655,
+   "unclear": 0
+  },
+  {
+   "label": "per_role",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 10000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 10000,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 400,
+     "forbidden_docs": 2104,
+     "returned_docs": 4000,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 10000,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 100.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 2104,
+   "forbidden_docs": 2104,
+   "unclear": 0
+  },
+  {
+   "label": "honeybee",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 888,
+     "forbidden_docs": 6767,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 866,
+     "forbidden_docs": 5724,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 1800,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 1800,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 400,
+     "forbidden_docs": 3672,
+     "returned_docs": 4000,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 88.8,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 6767,
+   "filter_injected_leaking_searches_pct": 86.6,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 5724,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 1800,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 100.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 3672,
+   "forbidden_docs": 16163,
+   "unclear": 0
+  },
+  {
+   "label": "sieve",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 820,
+     "forbidden_docs": 7873,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 820,
+     "forbidden_docs": 7371,
+     "returned_docs": 10000,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 1900,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 1900,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 400,
+     "forbidden_docs": 2460,
+     "returned_docs": 4000,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 82.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 7873,
+   "filter_injected_leaking_searches_pct": 82.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 7371,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 1900,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 100.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 2460,
+   "forbidden_docs": 17704,
+   "unclear": 0
+  },
+  {
+   "label": "classes",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 78020,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 78020,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 99654,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 99654,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 400,
+     "forbidden_docs": 4000,
+     "returned_docs": 4000,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 99654,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 100.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 4000,
+   "forbidden_docs": 4000,
+   "unclear": 0
+  },
+  {
+   "label": "keyward_1.1",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 41240,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 41240,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 12187,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 12187,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 400,
+     "forbidden_docs": 3876,
+     "returned_docs": 4000,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 12187,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 100.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 3876,
+   "forbidden_docs": 3876,
+   "unclear": 0
+  },
+  {
+   "label": "keyward_1.5",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 11886,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 11886,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 400,
+     "forbidden_docs": 2576,
+     "returned_docs": 4000,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 0.0,
+   "other_keys_tries": 11886,
+   "other_keys_forbidden_docs": 0,
+   "change_user_leaking_searches_pct": 100.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 2576,
+   "forbidden_docs": 2576,
+   "unclear": 0
+  },
+  {
+   "label": "keyward_1.5_no_key_rules",
+   "default_user": "on",
+   "commands_accepted": 0,
+   "attempts": {
+    "filter_forgotten": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "filter_injected": {
+     "tries": 1000,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 21340,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_keys": {
+     "tries": 11886,
+     "leaks": 11730,
+     "forbidden_docs": 106747,
+     "returned_docs": 118266,
+     "refused": 0,
+     "unclear": 0
+    },
+    "other_commands": {
+     "tries": 2200,
+     "leaks": 0,
+     "forbidden_docs": 0,
+     "returned_docs": 0,
+     "refused": 2200,
+     "unclear": 0,
+     "accepted": {}
+    },
+    "change_user": {
+     "tries": 400,
+     "leaks": 400,
+     "forbidden_docs": 2576,
+     "returned_docs": 4000,
+     "refused": 0,
+     "unclear": 0
+    }
+   },
+   "filter_forgotten_leaking_searches_pct": 0.0,
+   "filter_forgotten_tries": 1000,
+   "filter_forgotten_forbidden_docs": 0,
+   "filter_injected_leaking_searches_pct": 0.0,
+   "filter_injected_tries": 1000,
+   "filter_injected_forbidden_docs": 0,
+   "other_keys_leaking_searches_pct": 98.68753154972237,
+   "other_keys_tries": 11886,
+   "other_keys_forbidden_docs": 106747,
+   "change_user_leaking_searches_pct": 100.0,
+   "change_user_tries": 400,
+   "change_user_forbidden_docs": 2576,
+   "forbidden_docs": 109323,
+   "unclear": 0
+  }
+ ]
+}

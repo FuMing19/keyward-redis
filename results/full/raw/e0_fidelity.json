@@ -1,0 +1,53 @@
+{
+ "experiment": "e0_fidelity",
+ "settings_hash": "3629e3a4d0ca0e00",
+ "code_hash": "61cc2d04e00a81b9",
+ "git_commit": "736531c6bdda0175ea759806e237a8b48875fade",
+ "finished": "2026-12-21 04:59:16 +0800",
+ "hand_cases": [
+  {
+   "case": "A and B read documents 1-6, C reads 7-12, budget 1.5",
+   "expected": "[[0, 1], [2]]",
+   "found": "[[0, 1], [2]]",
+   "ok": true
+  },
+  {
+   "case": "A reads 1-8, B reads 5-12, budget 1.5",
+   "expected": "[[0], [1]]",
+   "found": "[[0], [1]]",
+   "ok": true
+  },
+  {
+   "case": "A reads 1-8, B reads 5-12, budget 1.2",
+   "expected": "[[0, 1]]",
+   "found": "[[0, 1]]",
+   "ok": true
+  },
+  {
+   "case": "A reads 1-4, B reads 5-10, C reads 11-18, budget 1.5",
+   "expected": "[[0], [1], [2]]",
+   "found": "[[0], [1], [2]]",
+   "ok": true
+  }
+ ],
+ "ratios": [
+  {
+   "policy": "tree",
+   "published": 3.5,
+   "ours": 3.8800000000000003,
+   "sd": 5.438959822042073e-16
+  },
+  {
+   "policy": "erbac",
+   "published": 7.0,
+   "ours": 7.014174999999999,
+   "sd": 0.30453568357327937
+  },
+  {
+   "policy": "uniform",
+   "published": 3.8,
+   "ours": 2.7957638888888887,
+   "sd": 0.009392566258798857
+  }
+ ]
+}
