@@ -1,4 +1,4 @@
-**Copies per document with one index per role**
+**Copies per document with one index per role, our generators without the 5% extra shares, mean and SD over 3 seeds**
 
 | policy | published (HoneyBee, Table 1) | our generator | SD |
 |---|---|---|---|

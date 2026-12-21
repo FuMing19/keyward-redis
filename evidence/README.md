@@ -18,6 +18,8 @@
 | `06_full_end.png` | The end of the full run: the objectives and the check sum | the same run |
 | `10_e0.png` | The output of E0. Above it, the push of the results to GitHub | `docker compose run --rm bench show e0` |
 | `11_e1.png` to `16_e6.png`, `18_e8.png` | The end of the output of E1 to E6 and E8 | `docker compose run --rm bench show e1` (to `e6`, and `e8`; E7 is in `e1`) |
-| `20_figures.png` | The figures that the code made from the raw results | the folder `results/full/figures` |
+| `20_figures.png` | The 10 figures made at the end of the full run (commit `f2f6fc2`); replaced by the remade ones in `22_figures.png` | the folder `results/full/figures` |
+| `21_report.png` | The tables and figures made again on 21 December 2026 with the clearer `experiments/report.py`: the date, the same objectives, "made from 73 raw files" and the same check sum. Above it, the push of commit `e005fac` | `Get-Date`, then `docker compose run --rm bench report full` |
+| `22_figures.png` | The 11 remade figures, with the new `e1_p95_8_clients` | the folder `results/full/figures` |
 
 `11_e1.png` shows the end of `e1_main` (seeds 1 to 3); seeds 4 and 5 (`e1_more_seeds`) are in the log.

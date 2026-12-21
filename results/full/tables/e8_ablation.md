@@ -1,4 +1,4 @@
-**KeyWard with one part removed, tree policy, skewed searches and changes**
+**KeyWard with one part removed, tree policy, 60,000 documents, skewed searches and changes, mean ± SD over 3 seed(s) per budget**
 
 | budget | variant | p50 (ms) | p95 (ms) | mean (ms) | recall@10 | copies | keys per search | commands to grant | commands to remove | removal p50 (ms) | seeds with the same keys as complete |
 |---|---|---|---|---|---|---|---|---|---|---|---|

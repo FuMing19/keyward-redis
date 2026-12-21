@@ -101,14 +101,24 @@ shared index's 11.80 ms and the 5.90 ms of HoneyBee\*. With the same total searc
 
 ![95th percentile search time of every method, 120,000 documents, mean of 5 seeds](results/full/figures/e1_p95_threads.png)
 
-*95th percentile search time with one client on the tree and ERBAC policies, 120,000 documents, a thread for every key search, mean and standard deviation over 5 seeds. One index per class was not run on ERBAC.*
+*95th percentile search time with one client on the tree and ERBAC policies, 120,000 documents, a thread for every key search, mean and standard deviation over 5 seeds. On the tree policy the bar of one index per class is cut so that the others stay readable; its value is printed in it. One index per class was not run on ERBAC.*
+
+![95th percentile search time of every method with 8 clients, 120,000 documents, mean of 5 seeds](results/full/figures/e1_p95_8_clients.png)
+
+*The same with 8 clients searching at the same time: the setting of objective O2 with 8 clients, which is not met on ERBAC (KeyWard 1.5 7.30 ms, limit 5.90 ms). The tree bar of one index per class is cut again.*
 
 ![Share of searches that return a forbidden document when the application forgets the permission filter](results/full/figures/e5_filter_forgotten.png)
 
 *Share of searches that return a forbidden document when the application forgets the permission filter (E5, tree policy, 20,000 documents, default user off, mean and standard deviation over 3 seeds).*
 
 All tables are in [results/full/tables](results/full/tables) (Markdown and CSV) and all figures in
-[results/full/figures](results/full/figures).
+[results/full/figures](results/full/figures). They were made again on 21 December 2026 with a clearer
+`experiments/report.py` and the command `docker compose run --rm bench report full`, from the same raw files, so the
+check sum above is the same. The versions made at the end of the run are in commit f2f6fc2. What changed: a bar that
+would hide all others is cut and its value printed in it; a new figure for 8 clients; panel letters; fuller captions;
+the column "storage budget reached" became "within its copy budget" ("-" for methods that do not report it); EF lists
+sorted as numbers; "(more than allowed)" marks in the equal-effort table; method names in the budget table; the x axis
+of the recall figure in words. No number in a table changed.
 
 ## Experiments
 

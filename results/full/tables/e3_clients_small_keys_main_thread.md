@@ -1,4 +1,4 @@
-**Searches per second with more clients, tree policy**
+**Searches per second with more clients, tree policy, 120,000 documents, small keys searched in the main thread; measured in 6 rounds, each with one window of 1 s per method and number of clients (the methods in a new random order in every round); mean ± SD over 5 seed(s)**
 
 | method | clients | searches/s |
 |---|---|---|

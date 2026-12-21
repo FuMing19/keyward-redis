@@ -1,4 +1,4 @@
-**erbac policy: median time of each method divided by that of KeyWard 1.5, same queries**
+**erbac policy: median time of each method divided by that of KeyWard 1.5, the same queries under both (5 seed(s), 1,000 queries each); a ratio above 1 and a positive effect mean KeyWard 1.5 is faster, below 1 and negative that it is slower; 95% interval from resampling whole roles**
 
 | method | pairs | ratio of medians | 95% low | 95% high | rank-biserial effect | seeds where KeyWard is faster | p (Wilcoxon, Holm) |
 |---|---|---|---|---|---|---|---|
