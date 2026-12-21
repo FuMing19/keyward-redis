@@ -9,8 +9,8 @@ filter, or a user manages to change it, forbidden documents come back. KeyWard s
 Redis key holds only documents that every role with access to that key may read**. Redis's own access rules then do
 the protecting, and no filter is needed. A planner decides which documents are copied, aiming at a storage budget.
 
-The repository holds the complete code and the settings. The raw results, the tables and figures made from them, the
-logs and the screenshots are added after the runs.
+The repository holds the complete code and the settings, the raw results of the full run, the tables and figures that
+the code made from them, and the logs and screenshots of the runs. The results are summarised below.
 
 ## Run it
 
@@ -36,7 +36,7 @@ folder: `ren results our-results` on Windows, `mv results our-results` elsewhere
 |---|---|---|
 | `tests` | Checks the placement rules, the logins, the permission changes and the repair. Every line must say PASSED | about 1 minute |
 | `quick` | A small version of every experiment, to check that all of it works on your computer | about 10 minutes |
-| `full` | The runs behind the report. If it stops, start the same command again: finished parts are skipped | about 4 to 7 hours |
+| `full` | The runs behind the report. If it stops, start the same command again: finished parts are skipped | 239 minutes on the laptop below |
 | `full e6` | One experiment of the full run (after E0, which all others need) | |
 | `report full` | Makes the tables and figures again from the saved results | about 1 minute |
 | `show e5` | Prints the log of one experiment (e0 to e6, and e8; E7 is part of e1) | a moment |
@@ -62,6 +62,53 @@ An objective that fails is printed as "not met". Times depend on the computer.
 
 \* HoneyBee and SIEVE are **our own re-implementations on Redis**, not the authors' programs. See
 [docs/reused-vs-new.md](docs/reused-vs-new.md).
+
+## Results of the full run
+
+| | |
+|---|---|
+| Computer | Laptop with an Intel Core Ultra 7 155H (22 logical processors), Docker Desktop 4.103.0 with WSL2, 16,117,688 kB of memory for the containers. The laptop has 32 GB of memory and Windows 11 Pro (not recorded by the code) |
+| Programs | Redis 8.12.2, Python 3.13.18, numpy 2.5.3, scipy 1.18.1, redis-py 8.2.1, spaCy 3.8.21 |
+| Code | Commit `736531c` with the tag `before-final-runs`; settings number `3629e3a4d0ca0e00`, code number `4c3ca064c03bd60a` |
+| Run | 21 December 2026, 04:59 to 08:57, 239 minutes: [evidence/logs/full_20261221_045906.log](evidence/logs/full_20261221_045906.log) |
+| Check sum | SHA-256 of [results/full/SHA256SUMS.txt](results/full/SHA256SUMS.txt), which lists the SHA-256 of each of the 73 raw files: `1aff3965982250384fe13c44774100344a1136f8e5c19cde14be2a198f2d9da2` |
+
+The processor, the memory for the containers and the program versions are also stored in
+`results/full/raw/environment_20261221_045906.json`. The objectives, copied from
+[results/full/tables/objectives.md](results/full/tables/objectives.md), which `experiments/report.py` made from the raw files:
+
+| objective | target | measured | result |
+|---|---|---|---|
+| E0 our HoneyBee behaves as published | faster than the shared filtered index on the tree policy | p95 2.00 ms against 5.11 ms | yes |
+| E0 our tree generator | copies per document within 15% of the published 3.5 | 3.88 | yes |
+| O1 security | default user off: 0 forbidden documents, accepted commands and unclear answers in every misuse test, also after a crash; the control without key rules must leak | 0 before and 0 after the crash test; control 327,820 | met |
+| O2 speed, erbac, 1 client(s) | p95 at most half of shared, not above HoneyBee* | KeyWard 2.48 ms, shared 8.14 ms, HoneyBee* 3.97 ms | met |
+| O2 speed, erbac, 8 client(s) | p95 at most half of shared, not above HoneyBee* | KeyWard 7.30 ms, shared 11.80 ms, HoneyBee* 5.90 ms | not met |
+| O3 memory, erbac | at most 1.5 times the shared index, not above HoneyBee* | 1.46 times; HoneyBee* 1.56 times | met |
+| O4 accuracy, erbac | recall@10 at least 0.95 for every method | lowest 0.962 (Shared index + filter) | met |
+| O4 accuracy at equal search effort, erbac | within 0.01 of one index per role, both with a total EF of 100 | KeyWard 0.977 (EF spent 100), one index per role 0.999 (EF spent 100) | not met |
+| O2 speed, tree, 1 client(s) | p95 at most half of shared, not above HoneyBee* | KeyWard 0.86 ms, shared 5.11 ms, HoneyBee* 2.00 ms | met |
+| O2 speed, tree, 8 client(s) | p95 at most half of shared, not above HoneyBee* | KeyWard 2.12 ms, shared 7.24 ms, HoneyBee* 3.44 ms | met |
+| O3 memory, tree | at most 1.5 times the shared index, not above HoneyBee* | 1.41 times; HoneyBee* 1.54 times | met |
+| O4 accuracy, tree | recall@10 at least 0.95 for every method | lowest 0.960 (SIEVE*) | met |
+| O4 accuracy at equal search effort, tree | within 0.01 of one index per role, both with a total EF of 100 | KeyWard 0.998 (EF spent 100), one index per role 1.000 (EF spent 100) | met |
+| O5 integrity (one transaction per change) | nothing returned after an acknowledged removal (the control with a fault must show some); every document in place after a crash and no change half-finished (step by step must show some) | 0 of 125,135 searches, control 64,975; 0 wrong documents and 0 half-finished changes in 20 crashes, step by step 16 in 20 | met |
+
+Two checks are not met, both on the ERBAC policy, where a KeyWard search with a budget of 1.5 copies visits 5.1 keys on
+average (2.1 on the tree policy). With 8 clients its 95th percentile search time is 7.30 ms, above both half of the
+shared index's 11.80 ms and the 5.90 ms of HoneyBee\*. With the same total search effort (EF 100) its recall@10 is
+0.977, against 0.999 for one index per role; the target was within 0.01.
+
+![95th percentile search time of every method, 120,000 documents, mean of 5 seeds](results/full/figures/e1_p95_threads.png)
+
+*95th percentile search time with one client on the tree and ERBAC policies, 120,000 documents, a thread for every key search, mean and standard deviation over 5 seeds. One index per class was not run on ERBAC.*
+
+![Share of searches that return a forbidden document when the application forgets the permission filter](results/full/figures/e5_filter_forgotten.png)
+
+*Share of searches that return a forbidden document when the application forgets the permission filter (E5, tree policy, 20,000 documents, default user off, mean and standard deviation over 3 seeds).*
+
+All tables are in [results/full/tables](results/full/tables) (Markdown and CSV) and all figures in
+[results/full/figures](results/full/figures).
 
 ## Experiments
 
