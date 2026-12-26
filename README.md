@@ -1,6 +1,6 @@
 # KeyWard: engine-enforced access control for vector search in Redis
 
-Final assessment project for SEG2102 Database Management Systems, Sunway College, September 2026.
+Final assessment project for SEG2102 Database Management Systems, Sunway University, September 2026.
 Group 96: Heng Fu Ming and Teh Yao Xuan.
 
 A company wants its staff to search documents by meaning, but a role must never receive a document it may
